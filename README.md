@@ -1,3 +1,3 @@
 - 👋 Hi, I’m Uljibuh Borjigin.
-- 🧬 Multiomics, scRNA, Vector Field, Attention, Recursive Latent Reasoning, RL.
+- 🧬 Multiomics, scRNA, Vector Field, Attention, Recursive Latent Reasoning, Neural Controlled Differential Equation.
 - 📫 How to reach me:  wulijibuhe333@gmail.com.
