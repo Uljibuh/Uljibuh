@@ -1,3 +1,3 @@
 - 👋 Hi, I’m Uljibuh Borjigin.
-- 🧬 Multiomics, scRNA, Vector Field, Attention, RNNs, Lie Algebra.
+- 🧬 Multiomics, scRNA, Vector Field, Attention, RNNs, Autoregressive (AR) models.
 - 📫 How to reach me:  wulijibuhe333@gmail.com.
